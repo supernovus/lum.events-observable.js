@@ -1,6 +1,6 @@
 {
   "name": "@lumjs/events-observable",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "exports":
   {
     ".": "./lib/index.js",
@@ -9,9 +9,7 @@
   },
   "dependencies": 
   {
-    "@lumjs/core": "^1.38.2"
-  },
-  "todoDependencies": {
+    "@lumjs/core": "^1.38.2",
     "@lumjs/events": "^1.0.0"
   },
   "devDependencies":
