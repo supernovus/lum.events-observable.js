@@ -1,0 +1,35 @@
+{
+  "name": "@lumjs/events-observable",
+  "version": "1.0.0",
+  "exports":
+  {
+    ".": "./lib/index.js",
+    "./tests": "./test/inc/observable.js",
+    "./package.json": "./package.json"
+  },
+  "dependencies": 
+  {
+    "@lumjs/core": "^1.38.2"
+  },
+  "todoDependencies": {
+    "@lumjs/events": "^1.0.0"
+  },
+  "devDependencies":
+  {
+    "@lumjs/build": "^1.1.0",
+    "@lumjs/tests": "^2.0.0"
+  },
+  "scripts":
+  {
+    "test": "lumtest.js",
+    "build-meta": "lum-build",
+    "build-jsdoc": "jsdoc -c ./jsdoc.js",
+    "build-docs": "npm run build-meta && npm run build-jsdoc"
+  },
+  "repository":
+  {
+    "type": "git",
+    "url": "https://github.com/supernovus/lum.events-observable.js.git"
+  },
+  "license": "MIT"
+}
